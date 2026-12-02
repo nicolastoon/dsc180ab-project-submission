@@ -1,0 +1,3 @@
+[submodule "realtime-organoid-XYZ"]
+	path = realtime-organoid-XYZ
+	url = https://github.com/khojah-lab/realtime-organoid-XYZ
