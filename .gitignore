@@ -18,6 +18,7 @@ segmentation-modeling/fitz-data/models/runs/
 
 # Environment and secrets
 .env
+.python-version
 
 # Editors and OS
 .vscode/
