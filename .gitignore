@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and model artifacts
+segmentation-modeling/fitz-data/data/
+segmentation-modeling/fitz-data/models/checkpoints/
+segmentation-modeling/fitz-data/models/logs/
+segmentation-modeling/fitz-data/models/predictions/
+segmentation-modeling/fitz-data/models/runs/
+
+# Environment and secrets
+.env
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
