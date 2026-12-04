@@ -24,7 +24,29 @@ Prompts:
 6. can you fix the formatting is sucks
 
 Nicolas:
-In data organization and exploratory analysis, I used Claude Code to extract the images from our source and write the EDA notebook:
+In data organization and exploratory analysis, I used Claude Code to extract the images from our source and write the EDA notebook.
 Prompts:
 1. Read the two pptx files in this directory. Extract and save the images from both files, naming each as <pptx-name>-<category>-<day>. Save only unique images: skip duplicates and images without a day label. Save them in a separate folder for each deck.
 2. Can you create an ipynb where you organize the data and run EDA on the images in @pptx_images/? For organizing the data, create a dataframe with the filepath and where each image came from (a column for the pptx it came from, the group if it has one, and the day taken). Short, brief descriptions of the visualizations or code output would be nice. Also, address missingness: duplicate and unlabeled images were removed from the original dataset.
+
+I also used Claude Code to help me generate report text and format it into LaTeX.
+Prompts:
+
+3. Using the EDA notebook and the U-Net model training results, can you help me with this report? I outlined what I want to talk about here.
+   ```
+   \section{Methodology}
+   Talk about choosing model architecture, how we annotated
+   
+   Talk about the process of setting up AWS
+   
+   \section{Results}
+   Talk about model test results (qualitative or quantitative)
+   
+   Talk about new features of the website/server
+   
+   \section{Discussion}
+   Briefly talk about how the things we did help us/the lab
+   
+   Briefly talk about how we will build on these things next quarter (don't overlap too much with the project proposal)
+   ```
+   Please ask clarifying questions about design choices if you don't know. Ask as many as you can to get a clear picture. In addition, please brainstorm some similar topics that may be relevant to this report. Ask me about the topics, and I will approve them.
