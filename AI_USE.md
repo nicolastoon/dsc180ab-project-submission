@@ -2,13 +2,18 @@
 
 Ricki:
 
-Brainstorming and feasibility: I used Codex to explore project ideas, compare approaches, and assess which options were feasible with our hardware and data.
-Methods and references: I asked Codex to suggest relevant methods, papers, and technical documentation. I reviewed the sources to decide which approaches fit our project.
-Report writing and editing: I used Codex to help draft technical descriptions and improve grammar and clarity. I checked the descriptions against our implementation and results.
-Debugging: I used Codex to investigate errors, identify possible causes, and suggest fixes that I could test.
-Independent testing and review: I tested each AI-generated function myself and asked Codex to explain how it worked. I used those explanations and my own test results to decide whether to keep, revise, or discard the suggested implementation.
+1. Brainstorming and feasibility: I used Codex to explore project ideas, compare approaches, and assess which options were feasible with our hardware and data.
+2. Methods and references: I asked Codex to suggest relevant methods, papers, and technical documentation. I reviewed the sources to decide which approaches fit our project.
+3. Report writing and editing: I used Codex to help draft technical descriptions and improve grammar and clarity. I checked the descriptions against our implementation and results.
+4. Debugging: I used Codex to investigate errors, identify possible causes, and suggest fixes that I could test.
+5. Independent testing and review: I tested each AI-generated function myself and asked Codex to explain how it worked. I used those explanations and my own test results to decide whether to keep, revise, or discard the suggested implementation.
 
-Prompts: “Compare ways to implement autofocus. Explain the tradeoffs between focusing once per well and refocusing at each tile. Identify which analysis and backup tasks can run in the background during image capture, and suggest what to test first.” “Find research papers or official documentation on focus scoring, object detection, and image preprocessing. For each source, summarize the method, explain its assumptions, and suggest how I could evaluate it on our images. Include a DOI or documentation link so I can review the source myself.” “Check this paragraph for grammar” “Trace this function using the input I provided. Compare the actual output with my expected result and identify where the behavior starts to differ. Give me a small test to confirm the cause, then suggest a fix and explain why it should work.” “Walk me through this function with one example input. Explain how it produces the output, what assumptions it makes, and how it handles missing or incomplete data. Give me test cases with expected results so I can run them myself and decide whether to keep or revise the implementation.”
+Prompts: 
+“Compare ways to implement autofocus. Explain the tradeoffs between focusing once per well and refocusing at each tile. Identify which analysis and backup tasks can run in the background during image capture, and suggest what to test first.” 
+“Find research papers or official documentation on focus scoring, object detection, and image preprocessing. For each source, summarize the method, explain its assumptions, and suggest how I could evaluate it on our images. Include a DOI or documentation link so I can review the source myself.” 
+“Check this paragraph for grammar” 
+“Trace this function using the input I provided. Compare the actual output with my expected result and identify where the behavior starts to differ. Give me a small test to confirm the cause, then suggest a fix and explain why it should work.”
+“Walk me through this function with one example input. Explain how it produces the output, what assumptions it makes, and how it handles missing or incomplete data. Give me test cases with expected results so I can run them myself and decide whether to keep or revise the implementation.”
 
 Eric:
 I used Gemini 4 Neon with Antigravity harness for all the code writing for this project. My development process was the following: 
